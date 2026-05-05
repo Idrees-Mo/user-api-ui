@@ -1,0 +1,42 @@
+<section class="detail-card">
+  <a class="back-link" routerLink="/">Back to users</a>
+
+  <div class="state" *ngIf="loading">Loading user details...</div>
+
+  <div class="state" *ngIf="!loading && userId === null">Invalid user id.</div>
+
+  <div *ngIf="!loading && userId !== null">
+    <h2>User Details</h2>
+    <p class="user-id">
+      ID: <strong>{{ userId }}</strong>
+    </p>
+
+    <div *ngIf="user; else notFound" class="edit-panel">
+      <div class="name-row" *ngIf="!isEditing">
+        <p class="user-name"><strong>Name:</strong> {{ user.name }}</p>
+        <button class="icon-btn" (click)="startEdit()" aria-label="Edit user">&#9998;</button>
+      </div>
+
+      <div *ngIf="isEditing" class="form-grid">
+        <label for="userName">Name</label>
+        <input id="userName" [(ngModel)]="editName" placeholder="Enter user name" />
+
+        <div class="button-row">
+          <button (click)="saveUser()" [disabled]="saving">
+            {{ saving ? 'Saving...' : 'Save changes' }}
+          </button>
+          <button type="button" class="ghost-btn" (click)="cancelEdit()" [disabled]="saving">
+            Cancel
+          </button>
+        </div>
+      </div>
+
+      <p class="message error" *ngIf="saveError">{{ saveError }}</p>
+      <p class="message success" *ngIf="saveSuccess">{{ saveSuccess }}</p>
+    </div>
+
+    <ng-template #notFound>
+      <p class="state">User not found.</p>
+    </ng-template>
+  </div>
+</section>

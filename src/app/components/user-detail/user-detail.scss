@@ -1,0 +1,129 @@
+:host {
+  display: block;
+}
+
+.detail-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(30, 41, 59, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 14px 35px rgba(14, 30, 37, 0.12);
+  margin: 0 auto;
+  max-width: 580px;
+  padding: 1.25rem;
+}
+
+.back-link {
+  color: #0f766e;
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  color: #0f172a;
+  margin: 0 0 0.25rem;
+}
+
+.user-id {
+  color: #475569;
+  margin: 0 0 1rem;
+}
+
+.edit-panel {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.name-row {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.user-name {
+  margin: 0;
+}
+
+.icon-btn {
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #334155;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 0.9rem;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.icon-btn:hover {
+  background: #ecfeff;
+  border-color: #67e8f9;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.65rem;
+}
+
+label {
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+input {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  padding: 0.7rem 0.8rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  background: linear-gradient(135deg, #0f766e, #0e7490);
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  justify-self: start;
+  padding: 0.65rem 1rem;
+}
+
+.ghost-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.message {
+  margin: 0;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.success {
+  color: #166534;
+}
+
+.state {
+  color: #64748b;
+}

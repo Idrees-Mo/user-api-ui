@@ -1,0 +1,101 @@
+.list-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(30, 41, 59, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 14px 35px rgba(14, 30, 37, 0.12);
+  margin: 0 auto;
+  max-width: 580px;
+  padding: 1.25rem;
+}
+
+h2 {
+  color: #0f172a;
+  margin: 0 0 0.9rem;
+}
+
+ul {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+li {
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.65rem 0.2rem;
+}
+
+li:last-child {
+  border-bottom: 0;
+}
+
+.user-name {
+  color: #0e7490;
+  font-weight: 600;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  gap: 0.35rem;
+}
+
+.icon-btn {
+  align-items: center;
+  background: transparent;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #334155;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 0.9rem;
+  height: 32px;
+  justify-content: center;
+  text-decoration: none;
+  width: 32px;
+}
+
+.edit-btn:hover {
+  background: #ecfeff;
+  border-color: #67e8f9;
+}
+
+.delete-btn:hover {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.add-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  flex: 1;
+  font-size: 1rem;
+  padding: 0.68rem 0.8rem;
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #0f766e, #0e7490);
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.68rem 1rem;
+}
+
+@media (max-width: 560px) {
+  .add-row {
+    flex-direction: column;
+  }
+
+  .add-row button {
+    width: 100%;
+  }
+}

@@ -16,4 +16,17 @@ export class UserService {
   addUser(name: string) {
     return this.http.post<User>(this.api, { name });
   }
+
+  deleteUser(id: number) {
+    return this.http.delete(`${this.api}/${id}`);
+  }
+
+  // get user by id, update user, etc. can be added here as needed
+  getUserById(id: number) {
+    return this.http.get<User>(`${this.api}/${id}`);
+  }
+
+  updateUser(id: number, name: string) {
+    return this.http.put(`${this.api}/${id}`, { name });
+  }
 }

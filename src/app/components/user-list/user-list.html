@@ -1,11 +1,23 @@
-<!-- user-list.component.html -->
-<h2>Users</h2>
+<section class="list-card">
+  <h2>Users</h2>
 
-<ul>
-  <li *ngFor="let user of users">
-    {{ user.name }}
-  </li>
-</ul>
+  <ul>
+    <li *ngFor="let user of users">
+      <span class="user-name">{{ user.name }}</span>
 
-<input [(ngModel)]="newName" placeholder="Enter name" />
-<button (click)="addUser()">Add</button>
+      <div class="actions">
+        <a class="icon-btn edit-btn" [routerLink]="['/users', user.id]" aria-label="Edit user"
+          >&#9998;</a
+        >
+        <button class="icon-btn delete-btn" (click)="deleteUser(user.id)" aria-label="Delete user">
+          &#10060;
+        </button>
+      </div>
+    </li>
+  </ul>
+
+  <div class="add-row">
+    <input [(ngModel)]="newName" placeholder="Enter name" />
+    <button class="add-btn" (click)="addUser()">Add user</button>
+  </div>
+</section>

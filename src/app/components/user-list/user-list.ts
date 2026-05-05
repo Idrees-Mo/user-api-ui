@@ -3,10 +3,11 @@ import { UserService } from '../../services/user.service';
 import { User } from '../../models/user/user';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 @Component({
   selector: 'app-user-list',
   standalone: true,
-  imports: [FormsModule, CommonModule],
+  imports: [FormsModule, CommonModule, RouterModule],
   templateUrl: './user-list.html',
   styleUrls: ['./user-list.scss'],
 })
@@ -31,6 +32,12 @@ export class UserList {
 
     this.userService.addUser(this.newName).subscribe(() => {
       this.newName = '';
+      this.loadUsers();
+    });
+  }
+
+  deleteUser(id: number) {
+    this.userService.deleteUser(id).subscribe(() => {
       this.loadUsers();
     });
   }
