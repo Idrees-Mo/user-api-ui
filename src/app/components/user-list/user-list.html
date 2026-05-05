@@ -6,8 +6,9 @@
       <span class="user-name">{{ user.name }}</span>
 
       <div class="actions">
-        <a class="icon-btn edit-btn" [routerLink]="['/users', user.id]" aria-label="Edit user"
-          >&#9998;</a
+        <!-- // view user details -->
+        <a class="icon-btn edit-btn" [routerLink]="['/users', user.id]" aria-label="View user">
+          &#128065;</a
         >
         <button class="icon-btn delete-btn" (click)="deleteUser(user.id)" aria-label="Delete user">
           &#10060;
